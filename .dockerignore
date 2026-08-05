@@ -1,0 +1,15 @@
+.venv/
+.git/
+.github/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.streamlit/
+dist/
+build/
+*.egg-info/
+notebooks/
+tests/
+docs/
+data/
