@@ -66,6 +66,11 @@ model (created by the `create_segment_model()` macro, wired in as a `pre_hook` o
 
 ## Validation against the local pipeline
 
+> **Scope:** the figures below come from the August 2026 run, before the October 2026 revision of
+> the liquidity and cashflow logic (see [scoring-methodology.md](scoring-methodology.md)). That
+> revision was mirrored in the dbt models, but this comparison has not been updated since. It is
+> also why the table shows 236 risk flags while the current demo data has 234.
+
 Both implementations were run against the *same* synthetic data (the same
 `data/synthetic_transactions.csv`, uploaded as-is to the bucket) and compared row by row:
 
